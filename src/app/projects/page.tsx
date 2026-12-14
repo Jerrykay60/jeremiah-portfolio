@@ -141,10 +141,6 @@ export default function ProjectsPage() {
             </span>{' '}
             {filteredProjects.length === 1 ? 'project' : 'projects'}
           </p>
-
-          <span className="text-xs font-semibold uppercase tracking-wider text-slate-400">
-            Portfolio / 2026
-          </span>
         </div>
 
         {/* Project cards */}

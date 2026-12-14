@@ -27,16 +27,6 @@ export function HeroSection() {
       <div className="mx-auto grid min-h-[calc(100svh-7rem)] max-w-[1600px] grid-cols-1 items-center gap-8 px-5 pb-12 sm:px-8 md:gap-12 lg:grid-cols-[0.82fr_1.18fr] lg:gap-8 lg:px-12 lg:pb-8 xl:px-16">
         {/* Left: Introduction */}
         <div className="relative z-10 order-1 max-w-2xl py-6 lg:py-16">
-          <div className="mb-7 inline-flex items-center gap-2.5  bg-white/[0.035] px-4 py-2">
-            <span className="relative flex h-2 w-2">
-              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-emerald-400 opacity-50" />
-              <span className="relative inline-flex h-2 w-2 rounded-full bg-emerald-400" />
-            </span>
-            <span className="text-xs font-medium tracking-wide text-[var(--muted)]">
-              Software developer · Lagos, Nigeria
-            </span>
-          </div>
-
           <p className="mb-4 text-sm font-semibold uppercase tracking-[0.22em] text-[var(--accent-blue)]">
             Hello, welcome to my portfolio
           </p>
@@ -44,9 +34,7 @@ export function HeroSection() {
           <h1 className="max-w-[700px] text-[clamp(3.2rem,6vw,6.3rem)] font-bold leading-[0.98] tracking-[-0.065em] text-[var(--foreground)]">
             I&apos;m Jeremiah
             <span className="mt-2 block text-[var(--muted)]">A Software</span>
-            <span className="block text-[var(--foreground)]">
-              Developer<span className="text-[var(--accent-blue)]">.</span>
-            </span>
+            <span className="block text-[var(--foreground)]">Developer</span>
           </h1>
 
           <p className="mt-7 max-w-lg text-base leading-8 text-[var(--muted)] sm:text-lg">
@@ -151,7 +139,6 @@ export function HeroSection() {
             <div className="absolute bottom-5 left-5 right-5 flex items-end justify-between gap-4 rounded-2xl border border-white/20 bg-black/35 p-4 backdrop-blur-xl sm:bottom-7 sm:left-7 sm:right-7 sm:p-6">
               <div className="min-w-0">
                 <div className="mb-2 flex items-center gap-2 text-xs font-medium uppercase tracking-[0.16em] text-white/70">
-                  <Sparkles size={14} aria-hidden="true" />
                   My approach
                 </div>
                 <p className="max-w-sm text-lg font-semibold leading-snug text-white sm:text-2xl">
@@ -168,11 +155,6 @@ export function HeroSection() {
               >
                 <ArrowRight size={21} aria-hidden="true" />
               </Link>
-            </div>
-
-            {/* Decorative corner detail */}
-            <div className="absolute right-5 top-5 rounded-full border border-white/20 bg-black/20 px-4 py-2 text-xs font-medium tracking-wide text-white/90 backdrop-blur-md sm:right-7 sm:top-7">
-              Portfolio / 2026
             </div>
           </div>
 

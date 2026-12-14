@@ -54,7 +54,6 @@ export default function HomePage() {
           <div className="mb-12 flex flex-col gap-6 md:mb-14 md:flex-row md:items-end md:justify-between">
             <div className="max-w-3xl">
               <div className="mb-5 inline-flex items-center gap-2 rounded-full border border-brand-blue/20 bg-brand-blue/[0.07] px-3.5 py-2 text-xs font-semibold uppercase tracking-[0.14em] text-brand-blue">
-                <Rocket className="h-3.5 w-3.5" />
                 <span>Featured engineering work</span>
               </div>
 
